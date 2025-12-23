@@ -1,0 +1,7 @@
+{
+  "name": "Copy of AGHA Medical Report Checker",
+  "description": "A professional AI-powered tool to analyze medical lab reports with simple Roman English explanations and motivating feedback.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
